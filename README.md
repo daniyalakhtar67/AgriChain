@@ -92,5 +92,6 @@ If you like this project, consider giving it a Star!
 
 <img width="720" height="1472" alt="WhatsApp Image 2026-08-04 at 6 22 52 PM" src="https://github.com/user-attachments/assets/930e46ef-7f71-4c69-bfc8-d582742deff5" />
 
+<img width="716" height="1496" alt="WhatsApp Image 2026-08-04 at 6 22 53 PM" src="https://github.com/user-attachments/assets/564bdf7c-4afb-4687-a695-16e2595470e4" />
 
-<img width="720" height="1500" alt="WhatsApp Image 2026-08-04 at 6 22 54 PM" src="https://github.com/user-attachments/assets/44ff50b9-8805-4827-9b0f-3a18a4415ab8" />
+<img width="720" height="1500" alt="WhatsApp Image 2026-08-04 at 6 22 54 PM" src="https://github.com/user-attachments/assets/940a125e-f5b7-438f-aa05-e5093187b380" />
