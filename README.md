@@ -24,15 +24,15 @@ lottie + weather_animation for the little animations
 intl to format sunrise/sunset times
 Project structure
 lib/
-├── main.dart                    # entry point
+├── main.dart # App entry point
 ├── models/
-│   └── weather_model.dart       # weather data model
+│ └── weather_model.dart # Weather data model
 ├── services/
-│   └── weather_services.dart    # talks to the OpenWeatherMap API
+│ └── weather_services.dart # OpenWeatherMap API calls
 ├── screens/
-│   └── home_screen.dart         # search bar + main UI
+│ └── home_screen.dart # Search UI & state handling
 └── widgets/
-    └── weather_card.dart        # the card that shows everything
+└── weather_card.dart # Weather display card + animations
 Running it yourself
 
 You'll need Flutter installed and an OpenWeatherMap API key (they're free, just sign up).
