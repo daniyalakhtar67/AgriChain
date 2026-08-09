@@ -1,4 +1,4 @@
-Weather App ☁️
+Weather App 
 
 Just a simple Flutter app I built to check the weather without opening a browser tab. Type in a city, hit the button, and it tells you what's going on outside, temperature, humidity, wind, sunrise/sunset, with a little animated icon that changes depending on the weather (sun, rain, clouds, snow).
 
