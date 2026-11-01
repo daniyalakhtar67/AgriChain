@@ -1,49 +1,88 @@
-# Weather App 
+# AgriChain – Agricultural Marketplace Application
 
-Just a simple Flutter app I built to check the weather without opening a browser tab. Type in a city, hit the button, and it tells you what's going on outside, temperature, humidity, wind, sunrise/sunset, with a little animated icon that changes depending on the weather (sun, rain, clouds, snow).
+## About the Project
 
-Nothing fancy, no forecasts or extra screens. Just a quick, clean way to check the weather.
+**AgriChain** is a Flutter-based mobile application developed to simplify agricultural trading by connecting farmers directly with buyers, shopkeepers, and industries.
 
-## What it does
-- Search any city and get live weather
-- Pulls real data from the OpenWeatherMap API
-- Shows temp, description, humidity, and wind speed
-- Sunrise/sunset times
-- Animated Lottie icons that match the weather
-- Background color shifts a bit depending on conditions (rainy = grey, clear = warm gradient, etc.)
-- Works on Android, iOS, Windows, and Web
+The main objective of this project is to reduce the involvement of unnecessary middlemen in agricultural transactions and provide farmers with better opportunities to sell their crops directly to potential buyers.
 
-## Why I made this
-Honestly, I just wanted something fast — most weather apps have too much going on. I wanted to open an app, type a city, and immediately see what I need without scrolling past ads or a 10-day forecast I didn't ask for.
+The application also provides a platform where farmers can purchase agricultural equipment from shopkeepers, creating a convenient digital marketplace for the agricultural community.
 
-## Built with
-- Flutter / Dart
-- OpenWeatherMap API for the actual weather data
-- `http` for API calls
-- `lottie` + `weather_animation` for the little animations
-- `intl` to format sunrise/sunset times
+## Problem Statement
 
-## Project structure
-```
-lib/
-├── main.dart                    # entry point
-├── models/
-│   └── weather_model.dart       # weather data model
-├── services/
-│   └── weather_services.dart    # talks to the OpenWeatherMap API
-├── screens/
-│   └── home_screen.dart         # search bar + main UI
-└── widgets/
-    └── weather_card.dart        # the card that shows everything
-```
+Farmers often face difficulties selling their crops at fair prices due to their dependence on multiple intermediaries. This can reduce their profits and make direct communication with buyers challenging.
 
-## Running it yourself
+Similarly, accessing agricultural equipment and connecting with relevant sellers can be inconvenient.
 
-You'll need Flutter installed and an OpenWeatherMap API key (they're free, just sign up).
+AgriChain aims to address these challenges through a centralized digital marketplace.
 
-```bash
-git clone https://github.com/daniyalakhtar67/Weather-App.git
-cd Weather-App
-flutter pub get
-flutter run
-```
+## Our Solution
+
+AgriChain provides a mobile platform where farmers, buyers, and shopkeepers can interact through dedicated user roles.
+
+Farmers can list their agricultural products, buyers can explore available crops, and shopkeepers can offer agricultural equipment.
+
+By bringing these participants together, the application aims to make agricultural transactions more accessible and convenient.
+
+## Key Features
+
+- **Role-Based Authentication:** Separate login and registration experiences for farmers, buyers, and shopkeepers.
+- **Farmer Marketplace:** Allows farmers to list their agricultural products for potential buyers.
+- **Product Browsing:** Enables buyers to explore available agricultural products.
+- **Equipment Marketplace:** Allows farmers to purchase agricultural equipment from shopkeepers.
+- **Cart Management:** Supports managing selected products before placing orders.
+- **Order Management:** Maintains product and order information.
+- **Payment Options:** Provides payment method selection.
+- **WhatsApp Integration:** Supports communication through WhatsApp.
+
+## Technologies Used
+
+- **Flutter** – Cross-platform mobile application development.
+- **Dart** – Programming language.
+- **Supabase** – Backend services and database management.
+- **PostgreSQL** – Relational database.
+- **Git & GitHub** – Version control and project collaboration.
+
+## Application Modules
+
+The application includes different modules for its user roles:
+
+- **Farmer:** Product listing, marketplace browsing, and equipment purchasing.
+- **Buyer:** Exploring agricultural products and placing orders.
+- **Shopkeeper:** Offering agricultural equipment and managing products.
+
+
+## What I Learned
+
+During the development of AgriChain, I gained practical experience in:
+
+- Developing cross-platform applications using Flutter and Dart.
+- Implementing role-based authentication.
+- Connecting Flutter applications with Supabase.
+- Working with relational databases and PostgreSQL.
+- Performing database operations and managing application data.
+- Implementing cart and order management functionality.
+- Integrating external communication features.
+- Understanding backend integration in mobile applications.
+
+## Project Experience
+
+AgriChain was an opportunity to apply my Flutter development knowledge to a practical problem in the agricultural sector.
+
+Throughout the development process, I explored mobile application architecture, database connectivity, backend integration, and different approaches to building a digital marketplace.
+
+The project helped strengthen my understanding of full-stack mobile application development.
+
+## Developer
+
+**Daniyal Akhtar**
+
+- GitHub: [@daniyalakhtar67](https://github.com/daniyalakhtar67)
+
+## Repository
+
+[View AgriChain on GitHub](https://github.com/daniyalakhtar67/AgriChain)
+
+---
+
+If you find this project interesting, feel free to explore the repository!
